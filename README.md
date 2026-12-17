@@ -7,15 +7,15 @@ Conteúdos da apresentação "AI Gateways: mais segurança e maior governança e
 
 Título da apresentação: **AI Gateways: mais segurança e maior governança em suas soluções de Inteligência Artificial**
 
-Evento: **Tech Summit Agosto 2026 - 2a edição**
+Evento: **DevOps + IA sem Desperdício**
 
-Data: **04/08/2026 (terça-feira)**
+Data: **27/08/2026 (quinta-feira)**
 
 Tecnologias e tópicos abordados: **MCP, Inteligência Artificial, LLMs, GitHub Copilot, Visual Studio Code, Azure DevOps, GitHub, Kubernetes, Docker, Grafana, Docker Compose, .NET, NuGet, Microsoft Learn, draw.io, Excalidraw, Mermaid, Linux...**
 
 Número de participantes: **30 pessoas**
 
-Link do evento (inscrições): [**RecrutaTech**](https://recrutatech.com.br/ingresso/techsummit0826_2)
+Link do evento (inscrições): [**RecrutaTech**](https://recrutatech.com.br/c/cafe-em-codigo/devops-ia-sem-desperdicio)
 
 Local: **Avenida Paulista, 1106 - 4o andar - Bela Vista - São Paulo/SP**
 
