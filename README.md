@@ -13,18 +13,7 @@ Evento: **DevOps + IA sem Desperdício**
 
 Data: **27/08/2026 (quinta-feira)**
 
-Tecnologias e tópicos abordados: **MCP, Inteligência Artificial, LLMs, GitHub Copilot, Visual Studio Code, Azure DevOps, GitHub, Kubernetes, Docker, Grafana, Docker Compose, .NET, NuGet, Microsoft Learn, draw.io, Excalidraw, Mermaid, Linux...**
-
-
-xxxxxxxxxxxxxxxxxxxxxxxxx
-
-Scripts do Docker Compose para subida de um ambiente do APISIX com capacidades de AI Gateway. Inclui monitoramento com OpenTelemetry + Grafana + Prometheus + Langfuse, com coleta de traces, métricas e logs. IAs testadas: Microsoft Foundry e Google Vertex.
-
-AI Gateways, APISIX, Grafana, Docker, Docker Compose, OpenTelemetry, Prometheus, Loki, Microsoft Foundry, Google Vertex...
-
-Inteligência Artificial, Segurança, Arquitetura de Soluções, LLMs, APISIX, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Docker, Kubernetes, Docker Compose, Microsoft Foundry, Google Vertex, OpenTelemetry, Grafana Cloud, Prometheus, Langfuse...
-
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+Tecnologias e tópicos abordados: **AI Gateways, APISIX, Inteligência Artificial, LLMs, Segurança, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Grafana, OpenTelemetry, Prometheus, Kubernetes, Docker, Docker Compose, OpenTelemetry, Prometheus, Loki, Microsoft Foundry, Google Vertex, Langfuse...**
 
 Número de participantes: **30 pessoas**
 
@@ -36,7 +25,7 @@ Acesse este [**link**](/img/) para visualizar todas as fotos da apresentação.
 
 Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft MVP)**.
 
-Deixo aqui meus agradecimentos à **Cilene Danta** por todo o apoio para que participássemos como palestrantes desta edição do **Tech Summit**.
+Deixo aqui meus agradecimentos à **Cilene Danta** por todo o apoio para que participássemos como palestrantes desta edição do evento **DevOps + IA sem Desperdício**.
 
 ---
 
