@@ -15,6 +15,17 @@ Data: **27/08/2026 (quinta-feira)**
 
 Tecnologias e tópicos abordados: **MCP, Inteligência Artificial, LLMs, GitHub Copilot, Visual Studio Code, Azure DevOps, GitHub, Kubernetes, Docker, Grafana, Docker Compose, .NET, NuGet, Microsoft Learn, draw.io, Excalidraw, Mermaid, Linux...**
 
+
+xxxxxxxxxxxxxxxxxxxxxxxxx
+
+Scripts do Docker Compose para subida de um ambiente do APISIX com capacidades de AI Gateway. Inclui monitoramento com OpenTelemetry + Grafana + Prometheus + Langfuse, com coleta de traces, métricas e logs. IAs testadas: Microsoft Foundry e Google Vertex.
+
+AI Gateways, APISIX, Grafana, Docker, Docker Compose, OpenTelemetry, Prometheus, Loki, Microsoft Foundry, Google Vertex...
+
+Inteligência Artificial, Segurança, Arquitetura de Soluções, LLMs, APISIX, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Docker, Kubernetes, Docker Compose, Microsoft Foundry, Google Vertex, OpenTelemetry, Grafana Cloud, Prometheus, Langfuse...
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
 Número de participantes: **30 pessoas**
 
 Link do evento (inscrições): [**RecrutaTech**](https://recrutatech.com.br/c/cafe-em-codigo/devops-ia-sem-desperdicio)
