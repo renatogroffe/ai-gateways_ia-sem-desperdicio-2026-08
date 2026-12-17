@@ -42,18 +42,14 @@ Deixo aqui meus agradecimentos à **Cilene Danta** por todo o apoio para que par
 
 ![Renato e Milton palestrando 1](img/aigateway-60.jpeg)
 
+![Renato e Milton palestrando 2](img/aigateway-12.jpeg)
 
+![Renato e Milton palestrando 3](img/aigateway-06.jpeg)
 
+![Renato e Milton palestrando 4](img/aigateway-03.jpeg)
 
+![Renato e Milton palestrando 5](img/aigateway-30.jpeg)
 
-12
+![Renato e Milton palestrando 6](img/aigateway-31.jpeg)
 
-6
-
-3
-
-30
-
-31
-
-43
+![Renato e Milton palestrando 7](img/aigateway-43.jpeg)
