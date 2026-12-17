@@ -39,3 +39,21 @@ Esta palestra foi realizada em conjunto com meu amigo **Milton Camara (Microsoft
 Deixo aqui meus agradecimentos à **Cilene Danta** por todo o apoio para que participássemos como palestrantes desta edição do **Tech Summit**.
 
 ---
+
+![Renato e Milton palestrando 1](img/aigateway-60.jpeg)
+
+
+
+
+
+12
+
+6
+
+3
+
+30
+
+31
+
+43
